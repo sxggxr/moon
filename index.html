@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>moon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🎵 Música de fondo -->
+  <audio id="bg-music" src="musica.mp3" autoplay loop></audio>
+
+  <div class="canvas">
+    <div class="moon"></div>
+  </div>
+
+  <script>
+    // Forzar autoplay en algunos navegadores
+    window.addEventListener("load", () => {
+      const music = document.getElementById("bg-music");
+      music.volume = 0.5; // volumen inicial
+      music.play().catch(() => {
+        console.log("Autoplay bloqueado por el navegador.");
+      });
+    });
+  </script>
+</body>
+</html>
